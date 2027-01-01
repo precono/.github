@@ -65,7 +65,7 @@ precono report --format agent --budget 400 precono.json
 | [precono-testsuite](https://github.com/precono/precono-testsuite) | Shared cross-runtime conformance vectors |
 | [precono-rs](https://github.com/precono/precono-rs) | Rust engine, `precono` CLI, `preconod`, `precono-lsp`, `precono-mcp` |
 | [precono-ruby](https://github.com/precono/precono-ruby) | Ruby gem |
-| [precono-python](https://github.com/precono/precono-python) | Python package |
+| [precono-python](https://github.com/precono/precono-py) | Python package |
 | [precono-ts](https://github.com/precono/precono-ts) | TypeScript package and browser entry |
 | [precono-go](https://github.com/precono/precono-go) | Go module and CLI |
 | [precono-vscode](https://github.com/precono/precono-vscode) | VS Code extension |
@@ -82,3 +82,4 @@ precono report --format agent --budget 400 precono.json
 - MCP diagnostics convention (PS 0003): https://www.precono.org/docs/documents/mcp-diagnostics-convention.html
 - Agent guides: https://www.precono.org/llms.txt and https://www.precono.org/llms-full.txt
 - Security policy: report vulnerabilities privately through GitHub security advisories on the relevant repository; see each repository's `SECURITY.md`. Secret scanning, push protection, CodeQL and Dependabot security updates are enabled across the organization.
+- Contributing: see [CONTRIBUTING.md](https://github.com/precono/.github/blob/main/CONTRIBUTING.md), [SUPPORT.md](https://github.com/precono/.github/blob/main/SUPPORT.md) and the [Code of Conduct](https://github.com/precono/.github/blob/main/CODE_OF_CONDUCT.md).
