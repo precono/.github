@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Documentation
+    url: https://www.precono.org/docs/
+    about: Read the Precono specification and guides.
+  - name: Security vulnerability
+    url: https://github.com/precono
+    about: Report security issues privately through the affected repository's security policy.

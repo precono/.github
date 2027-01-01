@@ -1,0 +1,36 @@
+name: Bug report
+description: Report incorrect behaviour, a crash or a documentation error
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug. For security vulnerabilities, use the private reporting process in the repository's security policy instead.
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Runtime version, schema version, or commit SHA
+      placeholder: "e.g. precono 0.1.8 / schema 0.3.0"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the problem and what you expected to happen
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction
+      description: Minimal input, command or code that reproduces the issue
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, runtime/language version, and relevant configuration
