@@ -11,7 +11,7 @@ body:
     attributes:
       label: Version
       description: Runtime version, schema version, or commit SHA
-      placeholder: "e.g. precono 0.1.10 / schema 0.3.0"
+      placeholder: "e.g. precono 0.3.0 / schema 0.3.0"
     validations:
       required: true
   - type: textarea
